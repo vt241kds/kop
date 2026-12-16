@@ -1,0 +1,21 @@
+.ds-table-wrap { overflow-x: auto; }
+
+.ds-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--font-size-sm);
+}
+
+.ds-table th,
+.ds-table td {
+  padding: var(--space-2);
+  text-align: left;
+  border-bottom: var(--border-width) solid var(--color-border);
+}
+
+.ds-table th { font-weight: var(--font-weight-bold); }
+.ds-table__row--clickable { cursor: pointer; }
+.ds-table__row--clickable:hover { background: var(--color-surface-hover); }
+
+/* Компенсує внутрішній відступ кнопки, щоб заголовок стояв рівно над клітинками */
+.ds-table__sort { margin-left: calc(-1 * var(--space-3)); }

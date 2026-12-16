@@ -1,0 +1,13 @@
+.ds-dl { margin: 0; }
+
+.ds-dl__row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  padding: var(--space-2) 0;
+  border-bottom: var(--border-width) solid var(--color-border);
+}
+
+.ds-dl__term { color: var(--color-text-muted); }
+.ds-dl__value { margin: 0; font-weight: var(--font-weight-bold); }

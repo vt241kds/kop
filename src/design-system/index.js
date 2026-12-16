@@ -1,0 +1,20 @@
+// Публічний API дизайн-системи. Додаток імпортує компоненти лише звідси.
+export { default as Button } from './atoms/Button/Button.jsx'
+export { default as Input } from './atoms/Input/Input.jsx'
+export { default as Select } from './atoms/Select/Select.jsx'
+export { default as Badge } from './atoms/Badge/Badge.jsx'
+export { default as Spinner } from './atoms/Spinner/Spinner.jsx'
+export { default as Stack } from './atoms/Stack/Stack.jsx'
+export { default as Grid } from './atoms/Grid/Grid.jsx'
+export { default as Container } from './atoms/Container/Container.jsx'
+
+export { default as Card } from './molecules/Card/Card.jsx'
+export { default as FormField } from './molecules/FormField/FormField.jsx'
+export { default as StatCard } from './molecules/StatCard/StatCard.jsx'
+export { default as StatusMessage } from './molecules/StatusMessage/StatusMessage.jsx'
+export { default as SegmentedControl } from './molecules/SegmentedControl/SegmentedControl.jsx'
+export { default as DescriptionList } from './molecules/DescriptionList/DescriptionList.jsx'
+
+export { default as DataTable } from './organisms/DataTable/DataTable.jsx'
+export { default as FilterBar } from './organisms/FilterBar/FilterBar.jsx'
+export { default as AppHeader } from './organisms/AppHeader/AppHeader.jsx'

@@ -1,0 +1,15 @@
+.ds-app-header {
+  display: flex;
+  align-items: center;
+  gap: var(--space-5);
+  padding: var(--space-3) var(--space-5);
+  background: var(--color-surface);
+  border-bottom: var(--border-width) solid var(--color-border);
+}
+
+.ds-app-header__brand { font-weight: var(--font-weight-bold); }
+.ds-app-header__brand a { color: var(--color-text); text-decoration: none; }
+.ds-app-header__nav { flex: 1; }
+
+.ds-app-header__nav a { color: var(--color-text-muted); text-decoration: none; }
+.ds-app-header__nav a[aria-current='page'] { color: var(--color-primary); font-weight: var(--font-weight-medium); }
